@@ -1,0 +1,26 @@
+#include <stdio.h>
+char name,department,grade;
+int year,sem,mark1,mark2,mark3,mark4,mark5,total;
+float avg;
+int main()
+{
+printf("Enter the  student name:");
+scanf("%s",&name);
+printf("Enter the department name:");
+scanf("%s",&department);
+printf("Enter the year:");
+scanf("%s",&year);
+printf("Enter the sem:");
+scanf("%S",&sem);
+printf("Enter the mark1,mark2,mark3,mark4,mark5:");
+scanf("%d,%d,%d,%d,%d",&mark1,&mark2,&mark3,&mark4,&mark5);
+total=(mark1,mark2,mark3,mark4,mark5);
+avg=(mark1,mark2,mark3,mark4,mark5)/5;
+printf("Name:%S",name);
+printf("Department:%s",department);
+printf("year:%s",year);
+printf("Sem:%s",sem);
+printf("total:%s",total);
+printf("avg:%s",avg);
+return 0;
+}
